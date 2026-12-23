@@ -59,7 +59,7 @@ For retraining, follow the [data and setup instructions](data/README.md). We use
 
 | Team member | Work | Code and analysis |
 | --- | --- | --- |
-| Stephen Igbinosa | Built the hourly panels and evaluated Poisson regression | [Panel checks](docs/audits/) and [Poisson results](results/poisson/README.md) |
+| Stephen Igbinosa | Built the hourly panels and evaluated Poisson regression | [Panel checks](docs/audits/), [Poisson results](results/poisson/README.md) and [standalone pipeline repo](https://github.com/igbinosa/nyc-taxi-poisson) |
 | Yaser Albaker | Engineered features and compared historical, linear and Lasso forecasts | [Models](src/models.py) and [evaluation](src/run.py) |
 | Yassine Kraiem | Tuned the tree models, compared services and combined results across models | [Validation](docs/section3-study.md) and [annual test](docs/section3-final.md) |
 | Jeanne MacGregor | Compared graph-based forecasts with three multilayer perceptrons | [Neural experiments](notebooks/README.md) |
